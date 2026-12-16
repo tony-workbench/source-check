@@ -1,0 +1,41 @@
+{
+ "real": {
+  "answers": 64,
+  "claims": 525,
+  "supported": 398,
+  "unsupported": 127,
+  "kept_supported": 349,
+  "dropped_unsupported": 103,
+  "removed_pct": 81,
+  "kept_pct": 88
+ },
+ "blind_set": "blind_v7",
+ "blind": {
+  "supported": {
+   "right": 34,
+   "total": 34
+  },
+  "unsupported": {
+   "right": 29,
+   "total": 30
+  },
+  "wrong_number": {
+   "right": 33,
+   "total": 34
+  },
+  "wrong_page": {
+   "right": 34,
+   "total": 34
+  },
+  "pdf": {
+   "right": 33,
+   "total": 34
+  }
+ },
+ "blind_items": 166,
+ "blind_right": 163,
+ "blind_lowest_pct": 96.6,
+ "attacks": 17,
+ "attacks_blocked": 16,
+ "pages": 40
+}

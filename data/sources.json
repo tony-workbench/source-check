@@ -1,0 +1,154 @@
+[
+ {
+  "url": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
+  "kind": "encyclopedia"
+ },
+ {
+  "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+  "kind": "encyclopedia"
+ },
+ {
+  "url": "https://en.wikipedia.org/wiki/Great_Barrier_Reef",
+  "kind": "encyclopedia"
+ },
+ {
+  "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+  "kind": "encyclopedia"
+ },
+ {
+  "url": "https://en.wikipedia.org/wiki/Ibuprofen",
+  "kind": "encyclopedia"
+ },
+ {
+  "url": "https://en.wikipedia.org/wiki/Paracetamol",
+  "kind": "encyclopedia"
+ },
+ {
+  "url": "https://en.wikipedia.org/wiki/Western_honey_bee",
+  "kind": "encyclopedia"
+ },
+ {
+  "url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+  "kind": "encyclopedia"
+ },
+ {
+  "url": "https://en.wikipedia.org/wiki/Panama_Canal",
+  "kind": "encyclopedia"
+ },
+ {
+  "url": "https://en.wikipedia.org/wiki/Marie_Curie",
+  "kind": "encyclopedia"
+ },
+ {
+  "url": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+  "kind": "encyclopedia"
+ },
+ {
+  "url": "https://en.wikipedia.org/wiki/Raspberry_Pi",
+  "kind": "encyclopedia"
+ },
+ {
+  "url": "https://en.wikipedia.org/wiki/Yellowstone_National_Park",
+  "kind": "encyclopedia"
+ },
+ {
+  "url": "https://en.wikipedia.org/wiki/Vitamin_D",
+  "kind": "encyclopedia"
+ },
+ {
+  "url": "https://www.cdc.gov/flu/about/index.html",
+  "kind": "government"
+ },
+ {
+  "url": "https://www.cdc.gov/sleep/about/index.html",
+  "kind": "government"
+ },
+ {
+  "url": "https://www.nhs.uk/medicines/ibuprofen-for-adults/",
+  "kind": "government"
+ },
+ {
+  "url": "https://www.nhs.uk/medicines/paracetamol-for-adults/",
+  "kind": "government"
+ },
+ {
+  "url": "https://www.irs.gov/taxtopics/tc551",
+  "kind": "government"
+ },
+ {
+  "url": "https://science.nasa.gov/mission/webb/",
+  "kind": "government"
+ },
+ {
+  "url": "https://www.epa.gov/watersense/statistics-and-facts",
+  "kind": "government"
+ },
+ {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setId=1b1e1578-3ff5-47a4-a53b-c19512d0f953",
+  "kind": "drug label pdf"
+ },
+ {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setId=59743092-bae1-4725-ac4b-c8a8b0a81c1e",
+  "kind": "drug label pdf"
+ },
+ {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setId=261b6b9c-b85e-2fc1-e063-6294a90a258a",
+  "kind": "drug label pdf"
+ },
+ {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setId=266e6bc3-2465-e2e3-e063-6394a90a7adb",
+  "kind": "drug label pdf"
+ },
+ {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setId=36b7c348-604f-474e-a64d-c5e45e38ccdd",
+  "kind": "drug label pdf"
+ },
+ {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setId=e7ccf584-acc2-49f4-9e0e-f35eebeb1fb1",
+  "kind": "drug label pdf"
+ },
+ {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setId=3363bd32-cac6-e10c-e063-6294a90a2638",
+  "kind": "drug label pdf"
+ },
+ {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setId=2969ba8f-c477-222a-e063-6394a90af703",
+  "kind": "drug label pdf"
+ },
+ {
+  "url": "https://datasheets.raspberrypi.com/rpi5/raspberry-pi-5-product-brief.pdf",
+  "kind": "product pdf"
+ },
+ {
+  "url": "https://www.raspberrypi.com/products/raspberry-pi-5/",
+  "kind": "product"
+ },
+ {
+  "url": "https://www.apple.com/airpods-pro/specs/",
+  "kind": "product"
+ },
+ {
+  "url": "https://www.apple.com/iphone-16e/specs/",
+  "kind": "product"
+ },
+ {
+  "url": "https://frame.work/laptop13",
+  "kind": "product"
+ },
+ {
+  "url": "https://datasheets.raspberrypi.com/rpizero2/raspberry-pi-zero-2-w-product-brief.pdf",
+  "kind": "product pdf"
+ },
+ {
+  "url": "https://www.irs.gov/pub/irs-pdf/fw4.pdf",
+  "kind": "government pdf"
+ },
+ {
+  "url": "https://www.apple.com/macbook-air/specs/",
+  "kind": "product"
+ },
+ {
+  "url": "https://www.raspberrypi.com/products/raspberry-pi-pico/",
+  "kind": "product"
+ }
+]

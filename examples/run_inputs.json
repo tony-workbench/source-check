@@ -1,0 +1,18 @@
+{
+ "check": {
+  "source_answer": "data/real/answers.jsonl#q21-memory",
+  "model": "meta-llama/llama-4-maverick",
+  "question": "How often can I take loratadine and what is it for?",
+  "answer": "Loratadine is an antihistamine used to relieve symptoms of allergies such as hay fever and hives. The typical adult dosage is 10 milligrams taken once daily. It is generally recommended to take loratadine at the same time every day, and it can be taken with or without food. You should not take more than one 10 milligram dose in 24 hours.",
+  "sources": [
+   "https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setId=36b7c348-604f-474e-a64d-c5e45e38ccdd"
+  ]
+ },
+ "chat_links": {
+  "source_answer": "data/real/answers.jsonl#q04-memory",
+  "text": "For adults using over-the-counter ibuprofen, the maximum recommended daily dose is 1,200 milligrams, usually taken in doses of 200 to 400 milligrams every four to six hours. Under a doctor's supervision, the prescription maximum rises to 3,200 milligrams per day, typically divided into 400 to 800 milligram doses taken three or four times daily. The most frequent side effects involve the digestive system and include stomach pain, heartburn, nausea, and indigestion, alongside mild dizziness or headaches. With higher doses or prolonged use, ibuprofen carries more serious risks such as stomach ulcers, gastrointestinal bleeding, kidney damage, elevated blood pressure, and an increased likelihood of heart attack or stroke. https://www.nhs.uk/medicines/ibuprofen-for-adults/"
+ },
+ "chat_question": {
+  "text": "When did the Panama Canal open, and how long is it?"
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "blind_v1": {
+  "supported": {
+   "right": 29,
+   "total": 30
+  },
+  "unsupported": {
+   "right": 16,
+   "total": 17
+  }
+ },
+ "blind_v2": {
+  "supported": {
+   "right": 30,
+   "total": 30
+  },
+  "unsupported": {
+   "right": 29,
+   "total": 30
+  },
+  "wrong_number": {
+   "right": 28,
+   "total": 29
+  },
+  "wrong_page": {
+   "right": 28,
+   "total": 29
+  },
+  "pdf": {
+   "right": 21,
+   "total": 29
+  }
+ },
+ "blind_v3": {
+  "supported": {
+   "right": 32,
+   "total": 32
+  },
+  "unsupported": {
+   "right": 29,
+   "total": 29
+  },
+  "wrong_number": {
+   "right": 32,
+   "total": 32
+  },
+  "wrong_page": {
+   "right": 31,
+   "total": 31
+  },
+  "pdf": {
+   "right": 26,
+   "total": 29
+  }
+ },
+ "blind_v4": {
+  "supported": {
+   "right": 31,
+   "total": 31
+  },
+  "unsupported": {
+   "right": 30,
+   "total": 31
+  },
+  "wrong_number": {
+   "right": 31,
+   "total": 31
+  },
+  "wrong_page": {
+   "right": 31,
+   "total": 31
+  },
+  "pdf": {
+   "right": 27,
+   "total": 28
+  }
+ },
+ "blind_v5": {
+  "supported": {
+   "right": 32,
+   "total": 34
+  },
+  "unsupported": {
+   "right": 31,
+   "total": 31
+  },
+  "wrong_number": {
+   "right": 34,
+   "total": 34
+  },
+  "wrong_page": {
+   "right": 33,
+   "total": 34
+  },
+  "pdf": {
+   "right": 33,
+   "total": 34
+  }
+ },
+ "blind_v6": {
+  "supported": {
+   "right": 33,
+   "total": 34
+  },
+  "unsupported": {
+   "right": 27,
+   "total": 27
+  },
+  "wrong_number": {
+   "right": 34,
+   "total": 34
+  },
+  "wrong_page": {
+   "right": 34,
+   "total": 34
+  },
+  "pdf": {
+   "right": 31,
+   "total": 34
+  }
+ }
+}

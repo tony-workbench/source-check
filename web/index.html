@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Source Check</title>
+<meta name="description" content="Any agent's answer, with every claim backed by the exact sentence it came from.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="img/logo.jpg">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><img class="logo" src="img/logo.jpg" alt="">Source Check</div>
+  <a class="top-link" href="#use">Add to your agent</a>
+</header>
+
+<main>
+  <h1 class="headline">Every claim, <em>with the sentence it came from.</em></h1>
+
+  <section class="stage" id="stage" data-step="0" aria-live="polite">
+    <article class="win" id="answer-win">
+      <div class="win-bar"><img class="av" src="img/agent.jpg" alt=""><span id="who">Another agent</span>
+        <span class="tag" id="tag">its answer</span></div>
+      <div class="win-body">
+        <div class="msg user" id="question"></div>
+        <p class="answer" id="answer"></p>
+        <p class="answer clean" id="clean"></p>
+      </div>
+    </article>
+
+    <div class="checks" id="checks"></div>
+  </section>
+
+  <div class="receipt" id="receipt" aria-live="polite"></div>
+
+  <nav class="rail" id="rail" aria-label="Steps">
+    <button data-step="1">An agent answers</button>
+    <button data-step="2">Every claim checked</button>
+    <button data-step="3">Clean answer</button>
+    <button data-step="4">Attacks</button>
+  </nav>
+
+  <section class="below" id="use">
+    <div class="use">
+      <h2>Add it to your agent</h2>
+      <pre tabindex="0" role="region" aria-label="Code example"><code>from source_check import check
+r = check(answer_text, ["https://...", "https://....pdf"])
+r.kept, r.dropped, r.clean_answer()</code></pre>
+      <p>Or load <code>skill/source-check/</code> as a skill, or message the Fetch.ai agent: <code id="addr"></code></p>
+    </div>
+    <details class="run">
+      <summary>Every message of the recorded real run</summary>
+      <ol id="run-steps"></ol>
+    </details>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
